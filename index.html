@@ -7,13 +7,16 @@ featured_posts:
   - the-case-of-the-missing-seconds-a-performance-detective-story
 ---
 
+<div class="hero">
 <section class="intro">
     <h1>Ich baue Software und betreibe sie auch.</h1>
     <p class="lead">
-        Seit 1999 entwickle ich Web-Anwendungen und Datenbanken, heute meist
-        mit Rust und PostgreSQL. Jahrelang war ich zudem für Qualität und
-        Monitoring verantwortlich. Darum gehört für mich dazu, dass man sieht,
-        ob eine Software im Alltag wirklich funktioniert.
+        Seit 1999 entwickle ich Web-Anwendungen und Datenbanken. Heute
+        baue ich vor allem Anwendungen, die zuverlässig laufen, mit Ihren
+        Anforderungen wachsen und sich langfristig betreiben lassen. Jahrelang
+        war ich zudem für Qualität und Monitoring verantwortlich. Darum gehört
+        für mich dazu, dass man sieht, ob eine Software im Alltag wirklich
+        funktioniert.
     </p>
     <p>
         Ich arbeite für Schweizer Unternehmen, die eine eigene Anwendung
@@ -26,80 +29,139 @@ featured_posts:
     heading="Kontakt"
     portrait_alt="Porträtfoto von Thomas Wieser"
     languages="Deutsch, Italienisch und Englisch"
-    region="Ostschweiz und Zürich"
+    region="Deutschschweiz, von Basel bis Chur"
     noscript="Bitte aktivieren Sie JavaScript, um Telefonnummer und E-Mail-Adresse zu sehen." %}
 
-<section class="services">
+</div>
+
+<nav class="page-nav" aria-label="Auf dieser Seite">
+    <a href="#angebot">Angebot</a>
+    <a href="#projekte">Projekte</a>
+    <a href="#ki">KI</a>
+    <a href="#weg">Mein Weg</a>
+    <a href="#artikel">Artikel</a>
+    <a href="#kontakt">Kontakt</a>
+</nav>
+
+<section class="services" id="angebot">
     <h2>Was ich für Sie tun kann</h2>
     <div class="service">
         <h3>Anwendungen bauen und betreiben</h3>
-        <p>
-            Von der Anforderung bis zur Anwendung, die jeden Tag läuft. Mit Rust
-            und PostgreSQL oder mit Python und Django. Betrieben wird sie in
-            Containern, je nach Grösse mit Docker Compose oder Kubernetes, und
-            Sie müssen sich nicht um Server, Backups oder Updates kümmern.
-        </p>
+        <div>
+            <p>
+                Ihre Abläufe passen in keine Standardsoftware? <strong>Ich
+                baue Ihnen die passende Anwendung und betreibe sie
+                auch.</strong> Um Server, Backups und Updates müssen Sie
+                sich nicht kümmern.
+            </p>
+            <p class="tech">
+                Mit Rust und PostgreSQL oder Python und Django, in
+                Containern, je nach Grösse mit Docker Compose oder
+                Kubernetes.
+            </p>
+        </div>
     </div>
     <div class="service">
         <h3>Daten zusammenführen und aufbereiten</h3>
-        <p>
-            ETL- und ELT-Strecken, die Daten aus verschiedenen Systemen
-            zuverlässig in PostgreSQL bringen. Dazu Schema-Design und Abfragen,
-            die auch bei wachsender Datenmenge schnell bleiben.
-        </p>
+        <div>
+            <p>
+                Ihre Zahlen liegen in mehreren Systemen, und jemand trägt
+                sie von Hand zusammen? <strong>Ich bringe sie automatisch an
+                einen Ort</strong>, und Auswertungen bleiben schnell, auch
+                wenn die Datenmenge wächst.
+            </p>
+            <p class="tech">
+                ETL- und ELT-Strecken, Schema-Design und Abfragen in
+                PostgreSQL.
+            </p>
+        </div>
     </div>
     <div class="service">
         <h3>Sicherheit in Schichten</h3>
-        <p>
-            Keine einzelne Schicht darf die letzte sein. Das API-Gateway prüft, wer
-            überhaupt durchkommt, signierte Tokens (JWT) weisen den Benutzer aus,
-            und Row-Level Security entscheidet in der Datenbank, welche Zeilen er
-            sieht. Ein Fehler im Anwendungscode öffnet so nicht gleich alle Daten.
-        </p>
+        <div>
+            <p>
+                Ein einziger Programmfehler darf nicht alle Kundendaten
+                offenlegen. Darum <strong>verlasse ich mich nie auf eine
+                einzelne Schutzschicht</strong>: Jede prüft für sich, wer
+                was sehen darf.
+            </p>
+            <p class="tech">
+                Das API-Gateway prüft, wer durchkommt, signierte Tokens
+                (JWT) weisen den Benutzer aus, und Row-Level Security
+                entscheidet in der Datenbank, welche Zeilen er sieht.
+            </p>
+        </div>
     </div>
     <div class="service">
-        <h3>Container mit wenig Angriffsfläche</h3>
-        <p>
-            Seit über zehn Jahren arbeite ich mit Docker und baue Linux-Container.
-            Heute am liebsten auf Basis der Images von Chainguard und Wolfi. Ins
-            Image kommt nur, was die Anwendung braucht, und sie läuft mit so
-            wenig Rechten wie möglich.
-        </p>
+        <h3>Wenig Angriffsfläche</h3>
+        <div>
+            <p>
+                Jedes überflüssige Programm auf einem Server ist eine Tür
+                mehr, die jemand bewachen muss. <strong>Ich liefere nur aus,
+                was Ihre Anwendung wirklich braucht</strong>, und sie läuft
+                mit so wenig Rechten wie möglich.
+            </p>
+            <p class="tech">
+                Seit über zehn Jahren Docker und eigene Linux-Container,
+                heute am liebsten auf Basis der Images von Chainguard und
+                Wolfi.
+            </p>
+        </div>
     </div>
     <div class="service">
         <h3>Datenschutz, der in der Technik steckt</h3>
-        <p>
-            Zwischen 2015 und 2025 habe ich bei einem Zürcher Fintech-Unternehmen
-            PII-Filter für verschiedene Systeme betreut. Dieses Wissen steckt in allen meinen
-            Projekten: Ich plane von Anfang an ein, welche Personendaten es
-            wirklich braucht, wer sie sieht und wann sie gelöscht werden.
-            Pragmaticket zum Beispiel hilft Verwaltungen mit Löschfristen,
-            Datenauszug und Änderungsprotokoll, ihre Pflichten aus dem Schweizer
-            Datenschutzgesetz (DSG) zu erfüllen. Und meine öffentlichen Websites
-            kommen ohne Tracking aus, auch diese.
-        </p>
+        <div>
+            <p>
+                Ein Kunde will wissen, was Sie über ihn gespeichert haben.
+                Können Sie antworten? <strong>Ich plane von Anfang an ein,
+                welche Personendaten es braucht, wer sie sieht und wann sie
+                gelöscht werden.</strong> Das hilft Ihnen, Ihre Pflichten
+                aus dem Schweizer Datenschutzgesetz (DSG) zu erfüllen. In
+                Pragmaticket sind Löschfristen, Datenauszug und
+                Änderungsprotokoll schon eingebaut, und meine öffentlichen
+                Websites kommen ohne Tracking aus, auch diese.
+            </p>
+            <p class="tech">
+                Zwischen 2015 und 2025 habe ich bei einem Zürcher
+                Fintech-Unternehmen PII-Filter für verschiedene Systeme
+                betreut. Dieses Wissen steckt in allen meinen Projekten.
+            </p>
+        </div>
     </div>
     <div class="service">
         <h3>Sehen, was im Betrieb passiert</h3>
-        <p>
-            Observability heisst, dass Sie von einem Problem erfahren, bevor
-            Ihre Kunden anrufen. Ich richte Metriken, Logs, Tracing und
-            Fehlererfassung ein, etwa mit Datadog oder selbst betriebenem
-            Sentry, dazu übersichtliche Dashboards und Alarme, die nur dann
-            kommen, wenn jemand handeln muss.
-        </p>
+        <div>
+            <p>
+                Erfahren Sie von Ausfällen erst, wenn ein Kunde anruft?
+                <strong>Ich richte Ihre Systeme so ein, dass Sie es vorher
+                merken</strong>, mit übersichtlichen Dashboards und Alarmen,
+                die nur dann kommen, wenn jemand handeln muss.
+            </p>
+            <p class="tech">
+                Observability mit Metriken, Logs, Tracing und
+                Fehlererfassung, etwa mit Datadog oder selbst betriebenem
+                Sentry.
+            </p>
+        </div>
     </div>
     <div class="service">
-        <h3>Systeme schneller und stabiler machen</h3>
-        <p>
-            Ihre Software ist zu langsam oder fällt immer wieder aus? Ich messe
-            zuerst, behebe dann die Ursache und schreibe auf, was es war.
-            Automatisierte Tests sorgen dafür, dass es behoben bleibt.
-        </p>
+        <h3>Gewachsene Software modernisieren</h3>
+        <div>
+            <p>
+                Ihre Software ist zu langsam, fällt immer wieder aus oder lässt
+                sich kaum noch erweitern? <strong>Ich messe zuerst</strong>, behebe
+                dann die Ursachen und erneuere die Anwendung Schritt für Schritt,
+                statt alles auf einmal zu ersetzen.
+            </p>
+            <p class="tech">
+                SQL-Tuning, Deadlock-Analyse und automatisierte Tests, damit
+                es behoben bleibt.
+            </p>
+        </div>
     </div>
 </section>
 
-<section class="product">
+<section class="product" id="projekte">
     <a class="product-image" href="https://www.pragmaticket.ch/">
         <img src="/assets/img/pragmaticket-de.jpg" width="1120" height="630" alt="Pragmaticket: Meldeformular auf dem Handy, Name und Adresse sind nach dem Scannen des QR-Codes schon ausgefüllt">
     </a>
@@ -111,8 +173,9 @@ featured_posts:
             verfolgt jedes Anliegen, bis es erledigt ist.
         </p>
         <p>
-            Dahinter stehen PostgreSQL mit Row-Level Security, PostgREST,
-            Supabase Auth und ein Frontend mit SvelteKit. Die KI läuft auf dem
+            Dahinter stehen <strong>PostgreSQL mit Row-Level Security, PostgREST
+            hinter einem API-Gateway und Worker in Rust</strong>, dazu ein Frontend
+            mit SvelteKit. Alles läuft in Containern auf Wolfi-Basis. Die KI läuft auf dem
             eigenen Server. Konzept, Entwicklung und Betrieb sind von mir.
         </p>
         <p><a href="https://www.pragmaticket.ch/">pragmaticket.ch ansehen</a></p>
@@ -120,17 +183,34 @@ featured_posts:
 </section>
 
 <section class="open-source">
-    <h2>Open Source: zocalo-sftp</h2>
+    <h2>Open Source</h2>
+    <div class="project">
+    <h3>zocalo-sftp</h3>
     <p>
         Ein gehärteter SFTP-Server für Container. Er trennt Projekte mit
         gewöhnlichen Linux-Gruppen und Dateirechten statt mit virtuellen
         Benutzern. Der Abgleich der Konfiguration ist in Rust geschrieben, das
-        Image baut auf Wolfi auf, wird jede Nacht neu gebaut und signiert.
+        Image baut auf Wolfi auf, wird <strong>jede Nacht neu gebaut und signiert</strong>.
     </p>
     <p><a href="https://zocalo-sftp.com/">zocalo-sftp.com</a> | <a rel="external" href="https://github.com/wiesion/zocalo-sftp">Quellcode auf GitHub</a></p>
+    </div>
+    <div class="project">
+    <h3>NemoChonkXe2</h3>
+    <p>
+            Für meine eigene KI-Hardware habe ich
+            <a rel="external" href="https://github.com/wiesion/NemoChonkXe2">NemoChonkXe2</a> spezifiziert und von
+            einem Agenten schreiben lassen: eine Engine in C++ und SYCL, die ein
+            Mistral-Modell mit 95 Milliarden Parametern auf Intel-Arc-Karten
+            ausführt. Auf zwei Karten erzeugt sie für eine einzelne Anfrage
+            <strong>über 100 Tokens pro Sekunde</strong>, bei 16 gleichzeitigen Sitzungen
+            zusammen bis zu 580. Die Rechenschritte sind gegen
+            genauere Referenzwerte geprüft, der Code ist Open Source.
+    </p>
+    <p><a rel="external" href="https://github.com/wiesion/NemoChonkXe2">Quellcode auf GitHub</a></p>
+    </div>
 </section>
 
-<section class="approach">
+<section class="approach" id="ki">
     <h2>KI schreibt mit, ich bin verantwortlich</h2>
     <p>
         Anforderungen klären, Regeln festlegen, Fehler vor der Produktion
@@ -141,23 +221,10 @@ featured_posts:
     <div class="service">
         <h3>In der Cloud und im eigenen Haus</h3>
         <p>
-            Ich arbeite mit Spitzenmodellen wie Claude und betreibe daneben eigene
-            KI-Hardware mit 64 GB VRAM. Darauf laufen offene Modelle mit lokalen
-            Agenten-Werkzeugen. Was dort verarbeitet wird, geht an keinen
-            KI-Anbieter.
-        </p>
-    </div>
-    <div class="service">
-        <h3>Eine eigene Inferenz-Engine</h3>
-        <p>
-            Für diese Hardware habe ich
-            <a rel="external" href="https://github.com/wiesion/NemoChonkXe2">NemoChonkXe2</a> spezifiziert und von
-            einem Agenten schreiben lassen: eine Engine in C++ und SYCL, die ein
-            Mistral-Modell mit 95 Milliarden Parametern auf Intel-Arc-Karten
-            ausführt. Auf zwei Karten erzeugt sie für eine einzelne Anfrage
-            über 100 Tokens pro Sekunde, bei 16 gleichzeitigen Sitzungen
-            zusammen bis zu 580. Die Rechenschritte sind gegen
-            genauere Referenzwerte geprüft, der Code ist Open Source.
+            Ich arbeite mit Spitzenmodellen wie Claude und betreibe daneben <strong>eigene
+            KI-Hardware mit 64 GB VRAM</strong>. Darauf laufen offene Modelle mit lokalen
+            Agenten-Werkzeugen. Was dort verarbeitet wird, <strong>geht an keinen
+            KI-Anbieter</strong>.
         </p>
     </div>
     <div class="service">
@@ -166,38 +233,66 @@ featured_posts:
             Auch ein guter Agent liegt manchmal falsch. Der Rust-Compiler weist
             ganze Fehlerklassen ab, und die Datenbank setzt die Zugriffsrechte
             selbst durch. Ob Regeln und Funktionen in PostgreSQL wirklich tun,
-            was sie sollen, prüfe ich mit pgTAP direkt in der Datenbank.
-            Architektur und Freigabe bleiben bei mir.
+            was sie sollen, <strong>prüfe ich mit pgTAP</strong> direkt in der Datenbank.
+            <strong>Architektur und Freigabe bleiben bei mir.</strong>
         </p>
     </div>
 </section>
 
-<section class="career">
+<section class="career" id="weg">
     <h2>Mein Weg</h2>
     <div class="service">
-        <p class="career-years">1999–2014</p>
+        <p class="career-years">1999–2006</p>
         <div>
-            <h3>Von Websites zu datenbankgestützter Software</h3>
+            <h3>Von Webdesign zu Web-Anwendungen</h3>
             <p>
                 Angefangen habe ich in Südtirol, wo ich herkomme, mit Websites für
-                lokale Betriebe. 2006 zog ich in die Schweiz, wo ich inzwischen
-                eingebürgert bin. Aus den Websites wurden Web-Anwendungen und später Software, bei der die Datenbank im
-                Zentrum steht. Am meisten gelernt habe ich bei einem grossen
-                Preisvergleich, den ich fast allein geschrieben habe. Alles lief
-                auf einem einzigen SQL Server, also mussten die Abfragen stimmen.
-                Seither denke ich in Mengen statt in Schleifen.
+                lokale Betriebe. Daraus wurden bald Web-Anwendungen, bei denen die
+                Datenbank im Zentrum steht.
             </p>
+        </div>
+    </div>
+    <div class="service">
+        <p class="career-years">2006–2014</p>
+        <div>
+            <h3>Software-Engineering in der Schweiz</h3>
+            <p>
+                2006 zog ich in die Schweiz, wo ich inzwischen eingebürgert bin. Hier
+                habe ich gelernt, Kunden zuerst bei der Arbeit zuzuschauen und erst
+                dann zu programmieren. Drei Projekte aus dieser Zeit:
+            </p>
+            <ul>
+                <li><strong>Preisvergleichsdienst:</strong> fast allein geschrieben, alles auf einem
+                    einzigen SQL Server. Seither denke ich in Mengen statt in
+                    Schleifen.</li>
+                <li><strong>Freigaben statt Excel:</strong> Drei Firmen pflegten eine riesige Datei, und
+                    sie zu prüfen war eine 70-Prozent-Stelle. Mit dem neuen System
+                    blieb Zeit für spannendere Compliance-Arbeit.</li>
+                <li><strong>Rechnungsversand:</strong> Einen Grossdrucker für Massenrechnungen habe ich
+                    über CUPS an ein eigens entwickeltes ERP angebunden. Ruby und
+                    Linux, abgesichert mit vielen Unit- und Integrationstests.</li>
+            </ul>
         </div>
     </div>
     <div class="service">
         <p class="career-years">2015–2025</p>
         <div>
-            <h3>Quality Manager in Teilzeit, daneben Freelancer</h3>
-            <p>
-                Bei einem Zürcher Fintech-Unternehmen verantwortlich für Qualität und
-                Releases, Monitoring, den Schutz von Personendaten (PII) und
-                Werkzeuge für Governance, Risk und Compliance (GRC). Daneben eigene Kundenprojekte.
-            </p>
+            <h3>Software-Engineering und Qualität</h3>
+            <ul>
+                <li><strong>Als Freelancer:</strong> Web-Anwendungen für eigene Kunden
+                    entwickelt und über Jahre gepflegt und erweitert, vor allem mit
+                    Python, Django und PostgreSQL.</li>
+                <li><strong>Betrieb für Kunden:</strong> Webserver und
+                    Produktionsumgebungen mit Docker, samt Observability. Für einen
+                    Kunden betreibe ich seit zehn Jahren den GitLab-Server.</li>
+                <li><strong>Kubernetes:</strong> gewachsene Manifeste modernisiert und
+                    zusammengeführt.</li>
+                <li><strong>In Teilzeit bei einem Zürcher Fintech-Unternehmen:</strong> als Quality Manager
+                    verantwortlich für Releases, Monitoring, den Schutz von
+                    Personendaten (PII) und Werkzeuge für Governance, Risk und
+                    Compliance (GRC). Auch dort habe ich entwickelt: interne
+                    Werkzeuge und schnellere PostgreSQL-Abfragen.</li>
+            </ul>
         </div>
     </div>
     <div class="service">
@@ -205,15 +300,41 @@ featured_posts:
         <div>
             <h3>Ganz selbständig</h3>
             <p>
-                Eigene Produkte wie Pragmaticket und zocalo-sftp, dazu Aufträge für
+                Software-Engineering in Vollzeit, heute meist mit Rust und PostgreSQL:
+                eigene Produkte wie Pragmaticket und zocalo-sftp, dazu Aufträge für
                 Unternehmen und Entwicklungsteams.
+            </p>
+            <p>
+                Dabei arbeite ich zunehmend mit KI-Agenten, mit Werkzeugen wie
+                Claude Code, Codex, Pi und oh-my-pi, und je nach Aufgabe mit
+                Spitzenmodellen oder offenen Modellen.
             </p>
         </div>
     </div>
 </section>
 
-<section class="articles">
+<section class="articles" id="artikel">
     <h2>Ausgewählte Artikel</h2>
     <p>Aus Projekten, auf Englisch. <a href="/blog/">Alle Artikel im Blog</a></p>
     {% include selected-posts.html %}
+</section>
+
+<section class="closing" id="kontakt">
+    <h2>Hängt Ihr Betrieb an einer Software, der Sie nicht mehr trauen?</h2>
+    <p>
+        Ich modernisiere gewachsene Anwendungen oder löse sie Schritt für
+        Schritt ab, während Ihr Betrieb weiterläuft. Danach sind sie sicherer
+        und zuverlässiger, und Sie sehen jederzeit, ob alles funktioniert.
+    </p>
+    <p>
+        Sie haben noch gar keine Software, nur Excel und Papier? Auch
+        damit fange ich gerne an.
+        Das erste Gespräch kostet nichts, und ich sage Ihnen ehrlich, ob
+        ich helfen kann.
+    </p>
+    <p class="contact-links" hidden>
+        <a data-contact="phone" data-parts="+41|76|419|12|31"></a>
+        <a data-contact="mail" data-parts="thomas|wiesion.ch"></a>
+    </p>
+    <noscript><p>Bitte aktivieren Sie JavaScript, um Telefonnummer und E-Mail-Adresse zu sehen.</p></noscript>
 </section>

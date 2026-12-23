@@ -1,6 +1,6 @@
 # Site settings
-title: "Software-Entwicklung Ostschweiz & Zürich"
-description: "Freelance-Entwickler mit über 20 Jahren Erfahrung: Rust, PostgreSQL, ETL/ELT, Observability, Sicherheit in Schichten und Datenschutz."
+title: "Software-Entwicklung & Betrieb in der Schweiz"
+description: "Freelance-Entwickler mit über 20 Jahren Erfahrung. Ich baue und betreibe Anwendungen, die zuverlässig laufen und mit Ihren Anforderungen wachsen."
 author: "Thomas Wieser"
 email: "thomas@wiesion.ch"
 baseurl: ""
