@@ -1,0 +1,7 @@
+{% comment %} Lists the posts named in page.featured_posts (slugs), in that order. {% endcomment %}
+<div class="post-list">
+    {% for slug in page.featured_posts %}
+    {% assign post = site.posts | where: "slug", slug | first %}
+    {% if post %}{% include post-preview.html post=post show_excerpt=true %}{% endif %}
+    {% endfor %}
+</div>

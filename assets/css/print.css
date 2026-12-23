@@ -53,7 +53,7 @@ main {
 
 /* Typography */
 h1, h2, h3, h4, h5, h6 {
-    font-family: "Cambria", serif;
+    font-family: "Caladea", serif;
     font-style: italic;
     color: var(--background-color);
     page-break-after: avoid;
@@ -214,7 +214,7 @@ img.content-img {
     border: 1px solid var(--background-color);
     padding: 1rem;
     margin-bottom: 1rem;
-    font-family: "Cambria", serif;
+    font-family: "Caladea", serif;
     font-style: italic;
 }
 

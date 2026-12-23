@@ -82,21 +82,9 @@ Es erfolgt ein Datentransfer in die USA. Cloudflare ist nach dem EU-US Data Priv
 
 Weitere Informationen zum Datenschutz bei Cloudflare: [https://www.cloudflare.com/de-de/privacypolicy/](https://www.cloudflare.com/de-de/privacypolicy/)
 
-#### Cloudflare Web Analytics
+#### Kein Tracking
 
-Diese Website nutzt Cloudflare Web Analytics, einen datenschutzfreundlichen Webanalysedienst. Cloudflare Web Analytics erhebt anonymisierte Daten über die Nutzung dieser Website, ohne Cookies zu verwenden. Die erhobenen Daten umfassen:
-
-- Anonymisierte IP-Adressen
-- Seitenaufrufe und besuchte URLs
-- Referrer (Herkunft des Zugriffs)
-- Browser und Betriebssystem
-- Gerätekategorie (Desktop, Mobile, Tablet)
-
-Die Datenverarbeitung erfolgt auf Basis des berechtigten Interesses des Websitebetreibers an der statistischen Analyse des Nutzerverhaltens zur Optimierung der Website (Art. 6 Abs. 1 DSG).
-
-Es werden keine Cookies gesetzt und keine Daten zur Identifizierung einzelner Nutzer erhoben.
-
-Weitere Informationen: [https://www.cloudflare.com/de-de/web-analytics/](https://www.cloudflare.com/de-de/web-analytics/)
+Diese Website verwendet keine Webanalyse und kein Tracking.
 
 ### Cookies
 
@@ -111,7 +99,7 @@ Bei Kontaktaufnahme per E-Mail werden die übermittelten personenbezogenen Daten
 Personenbezogene Daten werden nur an folgende Empfänger weitergegeben:
 
 - GitHub (Hosting)
-- Cloudflare (DNS und Web Analytics)
+- Cloudflare (DNS)
 
 Es erfolgt kein Verkauf von Daten an Dritte. Eine Weitergabe erfolgt nur im Rahmen der genannten Dienstleistungen zur technischen Bereitstellung der Website.
 
@@ -150,4 +138,4 @@ Schweiz<br>
 
 Diese Datenschutzerklärung kann jederzeit angepasst werden, um Änderungen in der Datenbearbeitung oder rechtlichen Anforderungen Rechnung zu tragen. Die aktuelle Version ist stets auf dieser Website abrufbar.
 
-**Stand:** 11.11.2025
+**Stand:** 23.12.2026

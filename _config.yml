@@ -1,6 +1,6 @@
 # Site settings
 title: "Software-Entwicklung Ostschweiz & Zürich"
-description: "Erfahrener Freelance-Entwickler: Web-Anwendungen, Datenbank-Optimierung, Full-Stack-Entwicklung. Für KMU und Entwicklungsteams. 20+ Jahre Expertise."
+description: "Freelance-Entwickler mit über 20 Jahren Erfahrung: Rust, PostgreSQL, ETL/ELT, Observability, Sicherheit in Schichten und Datenschutz."
 author: "Thomas Wieser"
 email: "thomas@wiesion.ch"
 baseurl: ""

@@ -1,88 +1,220 @@
 ---
-layout: two_column
+layout: home
 append_title: no
 lang: en
+translation: /
 title: "Software Engineering Eastern Switzerland & Zurich"
-description: "Senior software engineer specializing in backend development, PostgreSQL optimization, and scalable web applications. 20+ years building production systems."
+description: "Freelance software engineer with 20+ years of experience: Rust, PostgreSQL, data pipelines, observability, layered security and privacy."
+featured_posts:
+  - ship-fast-fix-forever-the-real-cost-of-skipping-architecture
+  - from-fragile-to-reliable-database-backed-job-processing-for-legacy-stacks
+  - the-case-of-the-missing-seconds-a-performance-detective-story
 ---
 
-<section class="left-section">
-    <h1>Software Development & Performance Engineering</h1>
-    <p>
-        With over 20 years of experience, I help Swiss companies and
-        engineering teams build performant, maintainable software solutions.
+<section class="intro">
+    <h1>I build software, and I keep it running.</h1>
+    <p class="lead">
+        I have been developing web applications and databases since 1999, these
+        days mostly with Rust and PostgreSQL. For years I was also responsible
+        for quality and monitoring. So for me, the job includes being able to
+        see whether software really works in daily use.
     </p>
-
-    <h2>For Businesses</h2>
     <p>
-        Need a custom web application, or is your existing software grinding
-        to a halt? I deliver straightforward, professional solutions—from
-        requirements gathering to production deployment. You focus on your
-        business; I handle the servers, databases, and pipelines.
+        I work for Swiss companies that need an application of their own, and
+        for engineering teams that need an experienced hand in the backend,
+        the database or operations.
     </p>
+</section>
 
-    <h2>For Engineering Teams & CTOs</h2>
-    <p>
-        Looking for senior-level reinforcement on complex backend projects,
-        database optimization, or infrastructure automation? I work independently,
-        bring deep technical expertise, and ship clean, maintainable code with
-        minimal ramp-up time.
-    </p>
+{% include contact.html
+    heading="Contact"
+    portrait_alt="Portrait of Thomas Wieser"
+    languages="German, Italian and English"
+    region="Eastern Switzerland and Zurich"
+    noscript="Please enable JavaScript to see the phone number and email address." %}
 
-    <h2>Recent Blog Posts</h2>
-    <div class="post-list">
-        {% for post in site.posts limit:3 %}
-        {% include post-preview.html post=post show_tags=false show_excerpt=false show_reading_time=false %}
-        {% endfor %}
+<section class="services">
+    <h2>What I can do for you</h2>
+    <div class="service">
+        <h3>Build and run applications</h3>
+        <p>
+            From requirements to an application that runs every day. With Rust and
+            PostgreSQL or with Python and Django. It runs in containers, with
+            Docker Compose or Kubernetes depending on its size, and you don't
+            have to think about servers, backups or updates.
+        </p>
+    </div>
+    <div class="service">
+        <h3>Bring data together</h3>
+        <p>
+            ETL and ELT pipelines that move data from different systems into
+            PostgreSQL reliably. Plus schema design, and queries that stay fast
+            as the data grows.
+        </p>
+    </div>
+    <div class="service">
+        <h3>Security in depth</h3>
+        <p>
+            No single layer should be the last one. The API gateway checks who gets
+            through at all, signed tokens (JWT) identify the user, and row-level
+            security decides inside the database which rows they can see. That
+            way, a bug in application code does not expose all the data.
+        </p>
+    </div>
+    <div class="service">
+        <h3>Containers with little attack surface</h3>
+        <p>
+            I have worked with Docker and built Linux containers for more than ten
+            years. These days I prefer to build on Chainguard and Wolfi images.
+            Only what the application needs goes into the image, and it runs
+            with as few privileges as possible.
+        </p>
+    </div>
+    <div class="service">
+        <h3>Privacy that is part of the system</h3>
+        <p>
+            Between 2015 and 2025 I looked after PII filters for various systems
+            at a Zurich fintech company. That experience is built into all my projects: from the
+            start, I plan which personal data is really needed, who sees it and
+            when it is deleted. Pragmaticket, for example, helps property
+            managers meet their duties under the Swiss data protection act
+            (FADP) with deletion deadlines, data exports and a change log. And
+            my public websites do without tracking, including this one.
+        </p>
+    </div>
+    <div class="service">
+        <h3>See what happens in production</h3>
+        <p>
+            Observability means you hear about a problem before your customers
+            call. I set up metrics, logs, tracing and error tracking, for
+            example with Datadog or self-hosted Sentry, along with clear
+            dashboards and alerts that only fire when someone needs to act.
+        </p>
+    </div>
+    <div class="service">
+        <h3>Make systems faster and more stable</h3>
+        <p>
+            Is your software too slow, or does it keep failing? I measure first,
+            then fix the cause and write down what it was.
+            Automated tests make sure it stays fixed.
+        </p>
     </div>
 </section>
 
-<section class="right-section">
-    <h1>Connect</h1>
-    <div class="connect-callout">
-        <img class="portrait" src="/assets/img/portrait.jpg" alt="Portrait photograph">
-        <div class="clearfix-mobile"></div>
-        <h3>Thomas Wieser</h3>
-        <span id="jsonly" style="display: none;">
-            <a href="#" onclick="window.open('tel:' + this.innerText.replace(/ /g, '')); return false;"><script>document.write("&#43;4&#49;")</script> 76 <script>document.write("&#x34;1&#57;")</script> 12 <script>document.write("&#x33;&#x31;")</script></a><br>
-            <a href="#" onclick="alert('mailto:' + this.innerText); return false;"><script>document.write("&#x74;&#104;&#x6F;")</script>mas<script>document.write("&commat;&#119;&#x69;&#101;")</script>sion<script>document.write("&#x2E;&#99;&#x68;")</script></a><br>
-        </span>
-        <script>document.getElementById("jsonly").style.display = "inherit";</script>
-        <noscript style="color: orange; display: block;">
-            Please activate JavaScript to be able to see phone number and email address.
-        </noscript>
-        <small>
-            Fluent in German, Italian & English<br>
-            Eastern Switzerland & Zurich
-        </small>
+<section class="product">
+    <a class="product-image" href="https://www.pragmaticket.ch/en/">
+        <img src="/assets/img/pragmaticket-en.jpg" width="1120" height="630" alt="Pragmaticket: request form on a phone, with name and address already filled in after scanning the QR code">
+    </a>
+    <div>
+        <h2>My own product: Pragmaticket</h2>
         <p>
-            <a rel="external" href="https://www.linkedin.com/in/wiesion/">LinkedIn</a> |
-            <a rel="external" href="https://github.com/wiesion">GitHub</a> |
-            <a rel="external" href="https://stackoverflow.com/users/3820185/wiesion">Stackoverflow</a>
+            Ticketing for small and mid-sized property managers. Tenants
+            report by QR code, form or email, and the team follows every
+            request until it is done.
         </p>
-        <div class="clearfix"></div>
+        <p>
+            Behind it are PostgreSQL with row-level security, PostgREST,
+            Supabase Auth and a SvelteKit frontend. The AI runs on its own
+            server. Concept, development and operation are mine.
+        </p>
+        <p><a href="https://www.pragmaticket.ch/en/">Visit pragmaticket.ch</a></p>
     </div>
+</section>
 
-    <h1>Services</h1>
-    <h2>Data & Backend Expertise</h2>
-    <ul>
-        <li>PostgreSQL: performance tuning, schema design, ETL/ELT</li>
-        <li>Performance optimization: caching, messaging, scaling</li>
-        <li>Containerization: Docker, Kubernetes, CI/CD</li>
-        <li>Observability: logging, metrics, tracing</li>
-    </ul>
+<section class="open-source">
+    <h2>Open source: zocalo-sftp</h2>
+    <p>
+        A hardened SFTP server for containers. It separates projects with
+        ordinary Linux groups and file permissions instead of virtual users.
+        Configuration is reconciled by a component written in Rust, and the
+        Wolfi-based image is rebuilt and signed every night.
+    </p>
+    <p><a href="https://zocalo-sftp.com/">zocalo-sftp.com</a> | <a rel="external" href="https://github.com/wiesion/zocalo-sftp">Source on GitHub</a></p>
+</section>
 
-    <h2>Full-Stack Development</h2>
-    <ul>
-        <li>Python (Django, Flask, FastAPI), Ruby (Rails, Sinatra)</li>
-        <li>Responsive frontend (JavaScript, HTML, CSS)</li>
-        <li>Git workflows, GitHub Actions, GitLab CI/CD</li>
-    </ul>
+<section class="approach">
+    <h2>AI writes code, I answer for it</h2>
+    <p>
+        Clarifying requirements, setting rules, catching mistakes before
+        production: that was my job for years as a quality manager. Today I
+        develop mostly with AI agents, and that same work decides whether the
+        result is any good.
+    </p>
+    <div class="service">
+        <h3>In the cloud and in-house</h3>
+        <p>
+            I work with frontier models such as Claude, and also run my own AI
+            hardware with 64 GB of VRAM. It serves open models to local agent
+            tools. Whatever is processed there goes to no AI provider.
+        </p>
+    </div>
+    <div class="service">
+        <h3>An inference engine of my own</h3>
+        <p>
+            For that hardware I specified
+            <a rel="external" href="https://github.com/wiesion/NemoChonkXe2">NemoChonkXe2</a> and had an agent write
+            it: an engine in C++ and SYCL that runs a Mistral model with 95
+            billion parameters on Intel Arc cards. On two cards it generates
+            over 100 tokens per second for a single request, and up to 580 in
+            total across 16 concurrent sessions. The
+            computations are checked against higher-precision references, and the
+            code is open source.
+        </p>
+    </div>
+    <div class="service">
+        <h3>Limits that hold</h3>
+        <p>
+            Even a good agent is sometimes wrong. The Rust compiler rejects whole
+            classes of mistakes, and the database enforces access rights itself.
+            Whether policies and functions in PostgreSQL really do what they
+            should, I test with pgTAP inside the database. Architecture and
+            final approval stay with me.
+        </p>
+    </div>
+</section>
 
-    <h2>Additional Services</h2>
-    <ul>
-        <li>Automated testing & quality assurance</li>
-        <li>Workflow optimization & process automation</li>
-        <li>Redmine: installation, customization, plugin development</li>
-    </ul>
+<section class="career">
+    <h2>How I got here</h2>
+    <div class="service">
+        <p class="career-years">1999–2014</p>
+        <div>
+            <h3>From websites to database-driven software</h3>
+            <p>
+                I started in South Tyrol, where I come from, with websites for local
+                businesses. In 2006 I moved to Switzerland, where I have since
+                become a citizen. The websites grew into web applications, and later into software with the database at its
+                centre. I learned the most from a large price comparison site
+                that I wrote almost single-handedly. Everything ran on one SQL
+                Server, so the queries had to be right. Since then I have thought
+                in sets instead of loops.
+            </p>
+        </div>
+    </div>
+    <div class="service">
+        <p class="career-years">2015–2025</p>
+        <div>
+            <h3>Part-time quality manager, freelancer alongside</h3>
+            <p>
+                At a Zurich fintech company, responsible for quality and releases,
+                monitoring, the protection of personal data (PII) and tools for
+                governance, risk and compliance (GRC). Client projects of my own alongside.
+            </p>
+        </div>
+    </div>
+    <div class="service">
+        <p class="career-years">since 2025</p>
+        <div>
+            <h3>Fully independent</h3>
+            <p>
+                My own products such as Pragmaticket and zocalo-sftp, plus work for
+                companies and engineering teams.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="articles">
+    <h2>Selected articles</h2>
+    <p>From real projects. <a href="/blog/">All articles on the blog</a></p>
+    {% include selected-posts.html %}
 </section>

@@ -84,21 +84,9 @@ Data is transferred to the USA. Cloudflare is certified under the EU-US Data Pri
 
 Further information on data protection at Cloudflare: [https://www.cloudflare.com/privacypolicy/](https://www.cloudflare.com/privacypolicy/)
 
-#### Cloudflare Web Analytics
+#### No Tracking
 
-This website uses Cloudflare Web Analytics, a privacy-friendly web analytics service. Cloudflare Web Analytics collects anonymized data about the use of this website without using cookies. The data collected includes:
-
-- Anonymized IP addresses
-- Page views and visited URLs
-- Referrer (origin of access)
-- Browser and operating system
-- Device category (desktop, mobile, tablet)
-
-Data processing is based on the legitimate interest of the website operator in statistical analysis of user behavior to optimize the website (Art. 6 para. 1 FADP).
-
-No cookies are set and no data is collected to identify individual users.
-
-Further information: [https://www.cloudflare.com/web-analytics/](https://www.cloudflare.com/web-analytics/)
+This website does not use web analytics or tracking.
 
 ### Cookies
 
@@ -113,7 +101,7 @@ When contacted through email, the transmitted personal data will be stored. The 
 Personal data is only disclosed to the following recipients:
 
 - GitHub (hosting)
-- Cloudflare (DNS and web analytics)
+- Cloudflare (DNS)
 
 Data is not sold to third parties. Disclosure only occurs within the scope of the mentioned services for the technical provision of the website.
 
@@ -152,4 +140,4 @@ Switzerland<br>
 
 This privacy policy may be updated at any time to reflect changes in data processing or legal requirements. The current version is always available on this website.
 
-**Last updated:** 11.11.2025
+**Last updated:** 23.12.2026

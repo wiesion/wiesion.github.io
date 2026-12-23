@@ -1,0 +1,21 @@
+{% comment %}
+Contact card. Parameters: heading, portrait_alt, languages, region, noscript
+{% endcomment %}
+<section class="connect-callout" aria-labelledby="contact-heading">
+    <img class="portrait" src="/assets/img/portrait.jpg" width="800" height="1200" alt="{{ include.portrait_alt }}">
+    <div>
+        <h2 id="contact-heading">{{ include.heading }}</h2>
+        <p class="contact-name">Thomas Wieser</p>
+        <p class="contact-links" hidden>
+            <a data-contact="mail" data-parts="thomas|wiesion.ch"></a><br>
+            <a data-contact="phone" data-parts="+41|76|419|12|31"></a>
+        </p>
+        <noscript><p class="noscript">{{ include.noscript }}</p></noscript>
+        <p class="contact-facts">{{ include.languages }}<br>{{ include.region }}</p>
+        <p class="contact-facts">
+            <a rel="external" href="https://www.linkedin.com/in/wiesion/">LinkedIn</a> |
+            <a rel="external" href="https://github.com/wiesion">GitHub</a> |
+            <a rel="external" href="https://stackoverflow.com/users/3820185/wiesion">Stack Overflow</a>
+        </p>
+    </div>
+</section>
