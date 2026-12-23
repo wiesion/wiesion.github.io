@@ -4,7 +4,7 @@ content_type: single_column
 append_title: yes
 lang: en
 title: "Legal: Imprint and Privacy policy"
-site_name: "Software Engineering Eastern Switzerland & Zurich"
+site_name: "Software Engineering & Operations in Switzerland"
 ---
 
 # Legal

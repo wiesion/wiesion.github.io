@@ -133,8 +133,9 @@ main {
 
 /* Home page */
 main.home {
+    --gap: 5rem;
     max-width: 1200px;
-    gap: 3.5rem;
+    gap: var(--gap);
 }
 
 .home h1,
@@ -157,6 +158,150 @@ main.home {
 .home .lead {
     font-size: 1.5rem;
     line-height: 1.45;
+}
+
+/* Key phrases stand out because the text around them is slightly dimmer */
+.home p,
+.home li,
+.home .post-excerpt {
+    color: #c5cfdb;
+}
+
+.home strong,
+.home .lead,
+.home .contact-name {
+    color: #ffffff;
+}
+
+.home h2 {
+    font-size: 2.1rem;
+}
+
+.home .connect-callout h2 {
+    font-size: 1.75rem;
+}
+
+.home section[id] {
+    scroll-margin-top: 5.5rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+/* Jump links, stay visible while scrolling */
+.page-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: -0.75rem;
+    margin-right: -0.75rem;
+    margin-bottom: calc(var(--gap) / -2);
+}
+
+.page-nav::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 calc(50% - 50vw);
+    background: var(--background-color);
+    border-bottom: 1px solid var(--highlight-color);
+}
+
+.hero {
+    display: grid;
+    gap: 2.5rem;
+}
+
+.page-nav a {
+    padding: 0.5rem 0.75rem;
+    font-family: "Caladea", serif;
+    font-style: italic;
+}
+
+.page-nav a[aria-current] {
+    background: var(--highlight-color);
+    color: var(--background-color);
+}
+
+/* Every second section sits on a darker band across the full window */
+.content {
+    overflow-x: clip;
+}
+
+main.home {
+    isolation: isolate;
+}
+
+.services,
+.approach,
+.articles,
+.closing {
+    position: relative;
+}
+
+.services::before,
+.approach::before,
+.articles::before,
+.closing::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: calc(var(--gap) / -2) calc(50% - 50vw);
+    background: rgba(0, 0, 0, 0.28);
+}
+
+/* Technology line below each service, for readers who look for it */
+.home .tech {
+    color: #93a7bd;
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+/* Closing contact block, in the lime of the header */
+.closing::before {
+    background: var(--highlight-color);
+}
+
+.home .closing h2,
+.home .closing p,
+.home .closing a {
+    color: var(--background-color);
+}
+
+.home .closing .contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2.5rem;
+    max-width: none;
+    margin-bottom: 0;
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.home .closing .contact-links[hidden] {
+    display: none;
+}
+
+.closing .contact-links a {
+    text-decoration: underline;
+}
+
+/* The last band runs down to the footer */
+.content > main.home {
+    padding-bottom: calc(var(--gap) / 2);
+}
+
+.open-source h3 {
+    margin: 0 0 0.5rem;
+}
+
+.project + .project {
+    margin-top: 2rem;
 }
 
 /* Contact card */
@@ -224,6 +369,20 @@ main.home {
     margin: 0;
 }
 
+.service p + p {
+    margin-top: 0.75rem;
+}
+
+.service ul {
+    max-width: 38em;
+    margin: 0.5rem 0 0;
+    padding-left: 1.25rem;
+}
+
+.service li {
+    margin-bottom: 0.25rem;
+}
+
 .service h3 {
     margin-bottom: 0.5rem;
 }
@@ -232,9 +391,12 @@ main.home {
     margin-bottom: 1.5rem;
 }
 
-.career-years {
+.home .career-years {
     color: var(--foreground-color);
-    font-weight: bold;
+    font-family: "Caladea", serif;
+    font-style: italic;
+    font-size: 1.6rem;
+    line-height: 1.3;
 }
 
 .articles .post-preview h3 {
@@ -798,12 +960,28 @@ a.tag:hover {
     
     /* Home page */
     main.home {
-        gap: 2.5rem;
+        --gap: 4rem;
         padding-top: 2rem;
     }
 
     .home .lead {
         font-size: 1.3rem;
+    }
+
+    /* Keeps all jump links on one line on small phones */
+    .page-nav {
+        margin-left: -0.4rem;
+        margin-right: -0.4rem;
+    }
+
+    .page-nav a {
+        padding: 0.5rem 0.4rem;
+        font-size: 1.1rem;
+    }
+
+    .page-nav a[href="#artikel"],
+    .page-nav a[href="#articles"] {
+        display: none;
     }
 
     .connect-callout {
@@ -946,19 +1124,12 @@ a.tag:hover {
     }
     
     main.home {
-        display: grid;
-        grid-template-columns: 1fr 29rem;
-        column-gap: 3rem;
         padding-top: 4rem;
     }
 
-    .home > .product,
-    .home > .services,
-    .home > .approach,
-    .home > .career,
-    .home > .open-source,
-    .home > .articles {
-        grid-column: 1 / -1;
+    .hero {
+        grid-template-columns: 1fr 29rem;
+        gap: 3rem;
     }
 
     .connect-callout {
@@ -975,6 +1146,44 @@ a.tag:hover {
         display: grid;
         grid-template-columns: 1fr 2fr;
         gap: 2rem;
+    }
+
+    /* First service across the full width, the others in pairs */
+    .services,
+    .approach,
+    .open-source {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 3rem;
+    }
+
+    .services > h2,
+    .services > .service:first-of-type,
+    .approach > h2,
+    .approach > p,
+    .open-source > h2 {
+        grid-column: 1 / -1;
+    }
+
+    .services > .service:not(:first-of-type),
+    .approach > .service {
+        display: block;
+    }
+
+    .project + .project {
+        margin-top: 0;
+    }
+
+    .articles .post-list {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3rem;
+    }
+
+    .articles .post-preview {
+        border-bottom: none;
+        padding-bottom: 0;
+        margin-bottom: 0;
     }
 
     /* GitHub callouts */
@@ -1005,5 +1214,13 @@ a.tag:hover {
     
     .toc-wrapper::-webkit-scrollbar-thumb {
         background: rgba(86, 203, 249, 0.5);
+    }
+}
+
+/* Small phones */
+@media (max-width: 400px) {
+    .page-nav a {
+        padding: 0.5rem 0.35rem;
+        font-size: 1rem;
     }
 }
